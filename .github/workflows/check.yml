@@ -29,6 +29,7 @@ jobs:
           PR: ${{ github.event.pull_request.number }}
           HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
         run: |
           set -euo pipefail
           author=$(echo "$AUTHOR" | tr '[:upper:]' '[:lower:]')
@@ -40,14 +41,11 @@ jobs:
             count=$((count+1))
             owner=$(echo "$f" | cut -d/ -f2 | tr '[:upper:]' '[:lower:]')
             max=0
-            case "$f" in
-              profiles/*/profile.md) max=16384 ;;
-              profiles/*/about.md) max=8192 ;;
-              profiles/*/articles/*.md)
-                echo "$f" | grep -Eq '^profiles/[^/]+/articles/[a-z0-9-]+\.md$' || { echo "::error file=$f::article names use lowercase letters, digits and hyphens"; fail=1; }
-                max=61440 ;;
-              *) echo "::error file=$f::only profile.md, about.md and articles/<slug>.md can be changed"; fail=1; continue ;;
-            esac
+            if [[ "$f" =~ ^profiles/[A-Za-z0-9-]{1,39}/profile\.md$ ]]; then max=16384
+            elif [[ "$f" =~ ^profiles/[A-Za-z0-9-]{1,39}/about\.md$ ]]; then max=8192
+            elif [[ "$f" =~ ^profiles/[A-Za-z0-9-]{1,39}/articles/[a-z0-9][a-z0-9-]{0,79}\.md$ ]]; then max=61440
+            else echo "::error::only profiles/<your-login>/profile.md, about.md and articles/<slug>.md can be changed (got: $f)"; fail=1; continue
+            fi
             if [ "$owner" != "$author" ]; then echo "::error file=$f::$AUTHOR can only edit profiles/$AUTHOR/"; fail=1; continue; fi
             if [ "$status" != "removed" ]; then
               gh api -H "Accept: application/vnd.github.raw" "repos/$HEAD_REPO/contents/$f?ref=$HEAD_SHA" > /tmp/file

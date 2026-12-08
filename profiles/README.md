@@ -7,48 +7,120 @@ Everyone ranked on a list gets a page at `/u/<your-login>/`. You edit it by sign
 ```
 ---
 headline: One line about you (up to 120 characters)
+quote: Optional. Your own pull quote, up to 200 characters
 website: https://example.com
 link: My project | https://github.com/you/project
-link: Open to work: embedded and firmware | https://example.com/cv
 role: 
 lives: 
 age: 
 coding_since: 
-background: 
 spoken: 
-working_on: 
 stack: 
-workload: 
-hours: 
-setup: 
-customs: 
-proudest: 
 open_to: 
-advice: 
+first_computer: 
+shaped_by: 
+mentor: 
+studied: 
+other_skills: 
+travels: 
+setback: 
+multipliers: 
+typical_day: 
+design_own: 
+collaboration: 
+walked_away: 
+build_for: 
+working_on: 
+sharpens: 
+message: 
+concerns: 
+next_year: 
+ai: 
+superintelligence: 
+self: 
 ---
 ```
 
-You can have up to 12 `link:` lines. Links must start with `https://` or `http://`.
+You can have up to 12 `link:` lines. Links must start with `https://` or `http://`. Every question is optional: leave it blank and it isn't shown.
 
-The questions are all optional. Leave any of them blank and it isn't shown. They appear on your page in three groups:
+### Quick facts
 
-| Key | Shown as | Group | Ideas | Max characters |
-| --- | --- | --- | --- | --- |
-| `role` | What I do | About me | Firmware engineer, indie game dev, student... | 60 |
-| `lives` | Where I live | About me | City and/or country | 60 |
-| `age` | Age | About me | A number, or a decade like 40s | 12 |
-| `coding_since` | Coding since | About me | The year you wrote your first program | 20 |
-| `background` | Education and background | About me | Schools, trades, self-taught, other careers | 200 |
-| `spoken` | Languages I speak | About me | Norwegian, English... | 80 |
-| `working_on` | Working on now | How I work | One sentence about your current project | 200 |
-| `stack` | Favourite languages and tools | How I work | Comma separated: Go, C, Rust, Postgres | 160 |
-| `workload` | Typical week | How I work | Hours, commits, side projects | 120 |
-| `hours` | When I code | How I work | Early mornings, nights, in sprints... | 80 |
-| `setup` | My setup | How I work | Machine, OS, editor, keyboard, voice control... | 200 |
-| `customs` | Habits and rituals | How I work | Coffee, music, walks, test first... | 200 |
-| `proudest` | Proudest work | Beyond the code | The thing you would show first | 200 |
-| `open_to` | Open to | Beyond the code | Hiring, collaboration, mentoring, talks | 120 |
-| `advice` | Advice to new coders | Beyond the code | One line you wish you had heard earlier | 200 |
+Short answers, also shown on the card when someone hovers over your name.
+
+| Key | Shown as | Ideas | Max characters |
+| --- | --- | --- | --- |
+| `role` | What I do | Firmware engineer, indie game dev, student... | 60 |
+| `lives` | Where I live | City and/or country | 60 |
+| `age` | Age | A number, or a decade like 40s | 12 |
+| `coding_since` | Coding since | The year you wrote your first program | 20 |
+| `spoken` | Languages I speak | Norwegian, English... | 80 |
+| `stack` | Favourite languages and tools | Comma separated: Go, C, Rust, Postgres | 160 |
+| `open_to` | Open to | Hiring, collaboration, mentoring, talks | 120 |
+
+### The interview
+
+Answer in your own words, up to 600 characters each. Answer five or more and you're featured on the Interviews page.
+
+
+**Origins**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `first_computer` | What was your first computer, and how old were you when you wrote your first code? | The machine, the year, the first thing you made |
+| `shaped_by` | Which machines and communities shaped you? | BBS, demo scene, forums, open source, a club... |
+| `mentor` | Who changed your path, and what did they see before you did? | A mentor, teacher, parent or friend |
+
+**Path**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `studied` | What did you study, and when did you turn toward code? | Schools, trades, self-taught, other careers |
+| `other_skills` | What skills outside code do you have, and how do they feed your work? | Trades, science, music, languages... |
+| `travels` | Where in the world has your work or travel taken you? | Places, and what they taught you |
+
+**Turning points**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `setback` | What setback or life change made you rethink how you work, and how did you adapt? | Only if you want to share it |
+| `multipliers` | Which tools or methods multiplied your speed? | AI, voice control, automation, a habit... |
+
+**How I build**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `typical_day` | What does a typical day look like, and what fuels it? | Hours, rituals, coffee, music... |
+| `design_own` | Which stacks do you use, and when do you design your own? | Off the shelf versus built from scratch |
+| `collaboration` | How do you collaborate and work with others? | Teams, open source, reviews, mentoring |
+
+**Values**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `walked_away` | What project have you walked away from, and why? | A line you would not cross |
+| `build_for` | Who do you build for, and what problem do you most want solved for ordinary people? | The people your work is for |
+
+**Now and next**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `working_on` | What are you building right now? | One or two sentences about your current project |
+| `sharpens` | Who or what sharpens your thinking? | People, books, places, problems |
+| `message` | You are on the top list. What is your message to anyone who wants your spot? | Say it straight |
+
+**Looking ahead**
+
+| Key | Question | Ideas |
+| --- | --- | --- |
+| `concerns` | What concerns you most in tech today? | Security, privacy, power, energy... |
+| `next_year` | Where will software development be one year from now? | AI, quantum computing, tools, jobs... |
+| `ai` | How do you see AI shaping your work? | What it does for you, what it should never do |
+| `superintelligence` | What do you think about superintelligence? | Hope, fear, timeline, what we should do |
+| `self` | What drives you, or worries you, about yourself as a builder? | Be honest |
+
+### Your highlight
+
+The card and the top of your page show one strong statement from you. If you set `quote:`, that's it. Otherwise the build picks the most powerful sentence from your answers and bio, favouring what you build, who you build for, what you walked away from and your message to challengers.
 
 An unknown key is reported by the check, so a typo doesn't silently disappear.
 
@@ -62,8 +134,8 @@ You don't write the card that pops out when someone hovers over your name. The b
 
 * your headline,
 * what you do, where you live, coding since and age, if answered,
-* the opening of your bio, cut at a sentence (about 420 characters),
-* your "Working on now" answer,
+* your highlight: your `quote:` or the strongest sentence from your answers,
+* what you are building right now,
 * up to 6 tags from your stack answer,
 * your commits, commits a day and article count, plus any signals,
 * your latest article and what you are open to.
