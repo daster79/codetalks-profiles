@@ -1,0 +1,69 @@
+name: check profile edit
+
+# Checks a pull request that edits profiles/<login>/: only the author's own
+# folder, only profile.md, about.md and articles/*.md, sizes, UTF-8, and the
+# author is ranked on codetalks.cc. A passing pull request is merged and goes
+# live with the next daily build. Nothing from the pull request is executed:
+# its files are only listed and measured through the GitHub API.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check-and-merge:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: check the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          author=$(echo "$AUTHOR" | tr '[:upper:]' '[:lower:]')
+          files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files?per_page=100" --jq '.[] | [.filename, .status] | @tsv')
+          [ -n "$files" ] || { echo "::error::the pull request changes no files"; exit 1; }
+          fail=0; count=0
+          while IFS=$'\t' read -r f status; do
+            [ -z "$f" ] && continue
+            count=$((count+1))
+            owner=$(echo "$f" | cut -d/ -f2 | tr '[:upper:]' '[:lower:]')
+            max=0
+            case "$f" in
+              profiles/*/profile.md) max=16384 ;;
+              profiles/*/about.md) max=8192 ;;
+              profiles/*/articles/*.md)
+                echo "$f" | grep -Eq '^profiles/[^/]+/articles/[a-z0-9-]+\.md$' || { echo "::error file=$f::article names use lowercase letters, digits and hyphens"; fail=1; }
+                max=61440 ;;
+              *) echo "::error file=$f::only profile.md, about.md and articles/<slug>.md can be changed"; fail=1; continue ;;
+            esac
+            if [ "$owner" != "$author" ]; then echo "::error file=$f::$AUTHOR can only edit profiles/$AUTHOR/"; fail=1; continue; fi
+            if [ "$status" != "removed" ]; then
+              gh api -H "Accept: application/vnd.github.raw" "repos/$HEAD_REPO/contents/$f?ref=$HEAD_SHA" > /tmp/file
+              size=$(wc -c < /tmp/file)
+              [ "$size" -le "$max" ] || { echo "::error file=$f::$size bytes, the limit is $max"; fail=1; }
+              iconv -f UTF-8 -t UTF-8 /tmp/file > /dev/null 2>&1 || { echo "::error file=$f::must be UTF-8 text"; fail=1; }
+            fi
+          done <<< "$files"
+          [ "$count" -le 60 ] || { echo "::error::too many files in one pull request"; fail=1; }
+          if ! curl -fsS https://codetalks.cc/data/ranked.txt | grep -qx "$author"; then
+            echo "::error::$AUTHOR is not ranked on any list yet"; fail=1
+          fi
+          exit $fail
+      - name: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$PR/merge" -f merge_method=squash -f sha="$HEAD_SHA"
