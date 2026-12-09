@@ -1,8 +1,8 @@
 ## Where it started
 I started coding at six or eight on the Atari, moved on to the Amiga and then the PC. I was a communications guy first: I ran my own dial-up BBS early on and became a hacker. Today I'm a communications expert in networks, operating systems and Cisco, and more I can't disclose. Later I studied and travelled internationally, from political science, history and the natural sciences to criminology and law, and finally computer science, which was always my calling.
 
-## The professor
-Professor Margaret Becket changed how I saw work. She could write a full report in hours, worked on supersonics and with the Privy Council, and used voice for productive work long before anyone called it AI. She saw what I am living now. We talked about Bitcoin before it existed. I miss our private sessions and economic discussions about digital currency. Thank you, Margaret! She is dearly missed.
+## My mentor
+The Rt Hon. the Baroness Beckett, Dame Margaret Beckett, changed how I saw work. I studied under her from 2006 to 2009. She could write a full report in hours and used voice for productive work long before anyone called it AI. She saw what I am living now. We talked about Bitcoin before it existed. I miss our sessions and economic discussions about digital currency. Thank you, Margaret!
 
 ## Metal, air and power
 I'm an engineer and a top TIG welder, an electrician, and trained in analogue electronics and pneumatic automation. I love melting metal and pushing limits. Energy fascinates me, and I work on it as an engineer.
