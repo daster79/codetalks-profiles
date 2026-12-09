@@ -1,16 +1,16 @@
 ---
 headline: Engineer
-quote: I have two destroyed hands. I use my voice for development and I am not working professionally at the moment.
-role: Coder, Engineer, Maths, Welding TIG, System Dynamics, Models
+quote: I have two injured hands from work injury. I use my voice for development and I am not working professionally at the moment:)
+role: Coder Inventor Welder Engineer
 lives: Norway
 age: 40 +
 coding_since: 1986
-spoken: Norwegian, English, Swedish and some more
+spoken: Norwegian, English, Swedish and some more!
 stack: Any language, I develop to my own custom need and love to revive old repositories and technologies, addicted to customisation of everything :) System Dynamics!
-open_to: Pretty busy and is limited due to injury. hobbyist atm.
+open_to: Pretty busy and is limited due to injury. hobbyist user
 first_computer: 8 years old or 6
-shaped_by: BBS, FORUMS before internet as we know it today
-mentor: A professor at university, Professor Margaret Becker, amazing inspirational character and her dedication to science and the commonwealth privy council. and some older early dudes. Atari was a big moment in time. that was early and also office editions of PC.
+shaped_by: BBS, FORUMS before internet as we know it today and before. Dialup from early days.
+mentor: Professor Margaret Becket an amazing inspirational characthers special skills that all came to fruit. Her dedicated time for common interests to science and her work in super sonics and privy council. Dearly missed lady. Her dedication to voice for productive work is stunning.
 studied: Electrician, Society and International relations, Criminology law, Computer Science. University and HighSchools write many papers also now and chipping away at some products.
 other_skills: Specialist Welding is my last job were i sustained an injury in hands.
 travels: I ve been all over the world visiting many countries and meet people. i am easy going and chill.
