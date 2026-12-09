@@ -1,35 +1,34 @@
 ---
-headline: Engineer who codes by voice, building my own AI and modelling complex systems
-quote: Using technology to get there faster still needs your own brain, no one else's. Keep testing and keep going.
-role: Engineer, coder, maths, system dynamics, TIG welding
+headline: Engineer, Inventor
+quote: I have two injured hands from work injury. I use my voice for development just hobby at the moment :)
+role: Coder Inventor Welder Engineer
 lives: Norway
-age: 40+
+age: 40 +
 coding_since: 1986
-spoken: Norwegian, English, Swedish and more
-stack: Any language. I build to my own needs, revive old repositories and technologies, and customise everything. System dynamics, Monte Carlo, statistics.
-open_to: Hobby projects for now. My time is limited by injury.
-first_computer: I was six or eight years old. Atari was a big moment early on, and office PCs came soon after.
-shaped_by: BBSes and forums, before the internet as we know it today.
-mentor: Professor Margaret Becker at university, an inspiring character with a deep dedication to science and to the Commonwealth Privy Council. And a few of the older early pioneers.
-studied: Electrician, society and international relations, criminology and law, and computer science, at high school and university. I have written many papers, and I am chipping away at several products now.
-other_skills: Specialist TIG welding was my last job, and that is where my hands were injured.
-travels: I have been all over the world, visiting many countries and meeting people. I am easy-going and calm.
-setback: The injury to my hands, and a serious illness, made coding my way of coping and my way of trying to find a cure. I brainstorm and test a lot with compute and very complex structures. I love Monte Carlo methods and economic models, and I do a lot of system dynamics and statistics. My wife has a PhD in the field, so I learn more than I expect.
-multipliers: I have built my own AI with my own interface, and I am testing it before deciding whether to release it. It connects to all the major model APIs and adds my own pre-layer and my own model, with machine-learning feedback built in so it keeps improving. It is made for my personal needs, to cope with a heavy load, not as a general app.
-typical_day: I have no set hours. I use my voice to kick off and update the code, and strategy runs all the time. I read most of the code and double-check it, and I take in an enormous amount of content every day. Many products are being built and tested at once. It is a busy time with a lot of resources at play that need tending, and my pace is rapid and still speeding up.
-design_own: Most of the stacks and tools I use, develop or modernise are in my public repositories, simply because that makes them easy for me to find. Only a few of my own projects are public.
-collaboration: Not much. I move on my own and get it done.
-walked_away: I don't need to these days, but blockchain stuff is something I left behind.
-wont_build: Blockchain stuff. And nothing that feeds war, injustice or wasted compute.
-build_for: Myself.
-working_on: Custom software and research into complex systems. Some products I am not allowed to talk about yet. That's life.
-sharpens: Music, good food, relaxing, reading and a lot of thinking.
-message: Keep building with your head held high. Technology can make you faster, but it still needs your input and your brain, no one else's. Keep testing, keep testing, keep going.
-cope: I build. After the injury to my hands and the illness, coding by voice became my way of coping, and of trying to find a cure. Music, food, reading and a lot of thinking keep me steady. Keep testing, keep going.
-five_years: Still building, at ten times today's pace. My own AI layer released or still working for me, my research into complex systems and illness published, and my articles on wasted compute and security out in the world.
-concerns: The growth in compute, and I mean wasted compute. I will publish articles on this topic later.
-next_year: Ten times more, for sure. Anyone who doesn't hire serious security professionals will pay a price. The talking is over; what counts now is delivery. A process that starts once, updates itself forever and makes its own decisions? We are already there. I am. I develop or tweak almost everything myself now, something I never had time for before, and I stay on top of it with monitoring. I will publish my views.
-ai: Hugely, but it is still me.
-superintelligence: Great. Let's solve illnesses now, not wait.
-self: War, injustice, illness, poverty, unfairness and cowardice.
+spoken: Norwegian, English, Swedish and some more!
+stack: Any language, I develop to my own custom need and love to revive old repositories and technologies, addicted to customisation of everything :) System Dynamics!
+open_to: Pretty busy and is limited due to injury. hobbyist user
+first_computer: 8 years old or 6
+shaped_by: BBS, FORUMS before internet as we know it today and before. Dialup from early days.
+mentor: Professor Margaret Becket an amazing inspirational characthers special skills that all came to fruit. Her dedicated time for common interests to science and her work in super sonics and privy council. Dearly missed lady. Her dedication to voice for productive work is stunning.
+studied: Electrician, Society and International relations, Criminology law, Computer Science. Engineering and Analouge Electeonics.
+other_skills: Specialist Welding, Materials expert, undisclosed
+travels: I ve been all over the world visiting many places and meet many of you our there. You know who i am. Irs all good with me.
+setback: Injury of hands from heavy work and also a serious illness with an expiry date have made nost matters urgent in my process. Its just different all moving at a relentless pace. I develop and work on some critical products and do lots of testibg. Have some sensitive work in space sector and defence. I love compute and idebtifying very complex structures. montecarlo system dynamics for predictions and other. and also love the economics models and statistics. PhD. I dont want to step on any toes. I just develop rapidly and like to customise anything in ny way. Thank you.
+multipliers: I have now build my own ai or si or whatever you call it. i have my own interface and now test it to make decision if i release or not. it carries access to all models apis but also my own pre layer and also my own model. i am more into personal needs than some general app. the need was there to cope with loads. machine learning feedback is inside the layer and it goes on and on.
+typical_day: I don't have a set time. i can use my voice to kick in and update the coding. and strategy is ongoing all the time.. i do read most code also and double check i do consume an enormous amount of content per day. i am not a collector or imposter. i just have many products being made right now. and a lot of testing. its a busy time in that sense, i have a lot of resources at play and organised and it takes tending to for sure. i have a rapid pace and will speed up further.
+design_own: most stacks and tools i use or develop or modernise is in my list repositories as open public. its just easier for me to find them. I don't have many of my own public.
+collaboration: I don't do a lot of that. i move on my own and just get it done.
+walked_away: Don't have to do that nowadays. Blockchain stuff.
+build_for: Myself
+working_on: custom software and research. complex systems. Some products I am not allowed to talk about sorry about that. its life.
+sharpens: music food chill read thinking a lot of learning about different topics. and new ways.
+message: Keep building product with your head high. using technology to work faster or get there does still require your input and brain. no body elses. keep testing and testing. keep going.
+cope: Nothing can. just a down and then a feeling o persistence normally bring another product out of the misery, at the moment I am on a mission lets say. I dont use GitHub for all my stuff yet. I just begun. I intend to stick around and even accelerate by many x and start spitting out useful products for everyone. I have so much hope.
+five_years: Pushing 50 - 100 million commits per year easy. dank.
+concerns: The increase in compute and I mean wasted compute. i will publish some articles into the topic later this year or early next year. It's important we use our energy smart and dont waste it.
+next_year: It can catapult your output and make you very productive very quickly. keep your morals dont do bad things. stay true to yourself. help people. create things.
+ai: Its a lot of help but it can never replace me and my experience throughout my work. ethics security and neatness of code. I am it still. I am the boss. the one who make all the calls and review. I have reviewers watching my workers 247.
+superintelligence: Its great for great things. can we solve decease? compute more efficient using open source? its awesome.
+self: War, injustices, fairness and justness. behave well in a good way. things I work to change. create product to better health life and wellbeing for people.
 ---
