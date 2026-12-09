@@ -18,9 +18,10 @@ setback: Injury of hands from heavy work and also a serious illness with an expi
 multipliers: I have now build my own ai or si or whatever you call it. i have my own interface and now test it to make decision if i release or not. it carries access to all models apis but also my own pre layer and also my own model. i am more into personal needs than some general app. the need was there to cope with loads. machine learning feedback is inside the layer and it goes on and on.
 typical_day: I don't have a set time. i can use my voice to kick in and update the coding. and strategy is ongoing all the time.. i do read most code also and double check i do consume an enormous amount of content per day. i am not a collector or imposter. i just have many products being made right now. and a lot of testing. its a busy time in that sense, i have a lot of resources at play and organised and it takes tending to for sure. i have a rapid pace and will speed up further.
 design_own: most stacks and tools i use or develop or modernise is in my list repositories as open public. its just easier for me to find them. I don't have many of my own public.
-collaboration: I don't do a lot of that. i move on my own and just get it done.
-walked_away: Don't have to do that nowadays. Blockchain stuff.
-build_for: Myself
+collaboration: I don't do a lot of that. i move on my own and just get it done. I learned to build 0 and 1 and whatever we can can call before lol. so from assembly and up. I know my maths and processes. I also studied Pneumatics air pressure gates. the same as became digital electronics. love it and can by heart.
+walked_away: Defensive project turned into attack products. not for me. Biological semi structures and nasty things I dont like. Blockchain, I dont want to talk about it please spare me.
+wont_build: Weapons offensive, keep morality is an important thing. Just because u can bite I dont have to bite.
+build_for: hobby and solving complex issue to help people improve their rights and lifes.
 working_on: custom software and research. complex systems. Some products I am not allowed to talk about sorry about that. its life.
 sharpens: music food chill read thinking a lot of learning about different topics. and new ways.
 message: Keep building product with your head high. using technology to work faster or get there does still require your input and brain. no body elses. keep testing and testing. keep going.
