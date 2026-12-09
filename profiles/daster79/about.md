@@ -1,8 +1,8 @@
 ## Where it started
-I started coding at six or eight on the Atari, moved on to the Amiga and then the PC. I was more of a communications guy than a programmer: I ran my own dial-up BBS early on and became a hacker. Later I studied and travelled internationally, from political science, history and the natural sciences to criminology and law, and finally computer science, which was always my calling.
+I started coding at six or eight on the Atari, moved on to the Amiga and then the PC. I was a communications guy first: I ran my own dial-up BBS early on and became a hacker. Today I'm a communications expert in networks, operating systems and Cisco, and more I can't disclose. Later I studied and travelled internationally, from political science, history and the natural sciences to criminology and law, and finally computer science, which was always my calling.
 
 ## The professor
-Professor Margaret Becket changed how I saw work. She could write a full report in hours, worked on supersonics and with the Privy Council, and used voice for productive work long before anyone called it AI. She saw what I am living now. We talked about Bitcoin before it existed. She is dearly missed.
+Professor Margaret Becket changed how I saw work. She could write a full report in hours, worked on supersonics and with the Privy Council, and used voice for productive work long before anyone called it AI. She saw what I am living now. We talked about Bitcoin before it existed. I miss our private sessions and economic discussions about digital currency. Thank you, Margaret! She is dearly missed.
 
 ## Metal, air and power
 I'm an engineer and a top TIG welder, an electrician, and trained in analogue electronics and pneumatic automation. I love melting metal and pushing limits. Energy fascinates me, and I work on it as an engineer.
@@ -17,4 +17,4 @@ I build tools for fairer access to justice and better health: health research co
 I love information, customisation, emulations and simulations, and modelling and prediction: R, Monte Carlo, system dynamics, economic models and statistics. I build full systems, any stack, and design my own when I need to. There's no stopping me.
 
 ## Now
-After travelling the whole world and living abroad since I was 16, with a lot of cultural interchange along the way, I live a simple life now in a fairly working-class small Norwegian town. Retired hacker, coder at heart. For the last ten years I've been coding full time, and now I'm a builder at full speed. I've only just started on GitHub, and I'm hoping to release several products soon.
+After travelling the whole world and living abroad since I was 16, with a lot of cultural interchange along the way, I live a simple life now in a fairly working-class small Norwegian town. Retired hacker, coder at heart. For the last ten years I've been coding full time, and now I'm a builder at full speed. I've only just started on GitHub, and not all my products are here yet. I'm training my own system so my own models can do the heavy lifting soon. I like to double performance every iteration; x2 is the preset each run. I turn negative experiences into products, I develop responsibly, and I'll soon publish articles on quantum workflow, networking and distributed quantum simulation.
