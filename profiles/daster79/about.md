@@ -5,7 +5,7 @@ I started coding at six or eight on the Atari, moved on to the Amiga and then th
 I studied under The Baroness Beckett from 2006 to 2009. She was smart, and she showed me what voice can do for productive work. My voice-to-type work is dedicated to her. She already understood AI back then and applied it in different ways. She was 20 years ahead, with an enormous and impressive productive rate, and a real dedication to the environment: important work at scale.
 
 ## Metal, air and power
-I'm an engineer and a top TIG welder, an electrician, and trained in analogue electronics and pneumatic automation. I love melting metal and pushing limits. Energy fascinates me, and I work on it as an engineer.
+I'm an engineer and a top TIG welder. I love melting metal and pushing limits. Energy fascinates me, and I work on it as an engineer.
 
 ## Hands and illness
 Heavy work injured my hands, and I live with a serious illness with an expiry date. That makes most things urgent. I code by voice with my own AI, and everything moves at a relentless pace.
