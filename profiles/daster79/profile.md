@@ -8,7 +8,7 @@ coding_since: 1986
 spoken: Norwegian, English, Swedish and more
 stack: Any stack, and I design my own when I need to.
 open_to: Projects that help people with civil and human rights.
-first_computer: I started simple coding at six or eight on the machines a friend's father brought us from IBM, like the ACS 8000-10, then moved on to the Atari, the Amiga and later the PC.
+first_computer: I started simple coding at six years old on the machines a friend's father brought us from IBM, like the ACS 8000-10, then moved on to the Atari, the Amiga and later the PC.
 shaped_by: BBSes and forums, before the internet as we know it today. I ran my own dial-up BBS from an early age, and I've done a lot of development across many different industries. All of it shaped me.
 mentor: The Baroness Beckett. I studied under her from 2006 to 2009. She was smart, and her use of voice for productive work was stunning. My voice-to-type work is dedicated to her. She already understood AI back then and applied it in different ways. She was 20 years ahead, with an enormous and impressive productive rate, and a real dedication to the environment: important work at scale.
 studied: I studied and travelled internationally. Political science, society and international relations, history, biology, chemistry and languages, then criminology and law at university, before I switched to computer science, which was always my calling. I also trained in engineering.
