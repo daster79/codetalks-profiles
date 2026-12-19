@@ -197,6 +197,6 @@ The opportunity is to bring them together.
 
 [Read the complete white paper](https://raw.githubusercontent.com/daster79/kairos/main/Kairos-Rails-White-Paper.pdf) · [GitHub repository](https://github.com/daster79/kairos) · [SHA-256 verification](https://github.com/daster79/kairos#verify-the-pdf)
 
-**Licence:** Kairos Rails is released under the [Apache 2.0 licence](https://github.com/daster79/kairos/blob/main/LICENSE). This covers Kairos Rails only. The Code Talks website is not open source.
+**Licence:** Kairos Rails is released under the [Apache 2.0 licence](https://github.com/daster79/kairos/blob/main/LICENSE).
 
 Special thanks to Bram Cohen and the generations of researchers and engineers whose contributions to distributed computing made this work possible.
