@@ -6,7 +6,7 @@ lives: A small working-class town in Norway
 age: 40+
 coding_since: 1986
 spoken: Norwegian, English, Swedish and more
-stack: Any stack, and I design my own when I need to.
+stack: C, C++, Java, Assembly, any stack, and I design my own when I need to.
 open_to: Projects that help people with civil and human rights.
 first_computer: I started simple coding at six years old on the machines a friend's father brought us from IBM, like the ACS 8000-10, then moved on to the Atari, the Amiga and later the PC.
 shaped_by: BBSes and forums, before the internet as we know it today. I ran my own dial-up BBS from an early age, and I've done a lot of development across many different industries. All of it shaped me.
