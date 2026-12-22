@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           author=$(echo "$AUTHOR" | tr '[:upper:]' '[:lower:]')
-          files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files?per_page=100" --jq '.[] | [.filename, .status] | @tsv')
+          files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files?per_page=100" --jq '.[] | [.filename, .status], (select(.previous_filename) | [.previous_filename, "removed"]) | @tsv')
           [ -n "$files" ] || { echo "::error::the pull request changes no files"; exit 1; }
           fail=0; count=0
           while IFS=$'\t' read -r f status; do
